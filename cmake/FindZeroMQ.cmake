@@ -140,7 +140,7 @@ if(ZeroMQ_LIBRARY)
         set_target_properties(libzmq PROPERTIES
           IMPORTED_LOCATION_RELEASE "${ZeroMQ_LIBRARY_RELEASE}")
   get_filename_component(ZeroMQ_LIBRARY_DIRECTORY ${ZeroMQ_LIBRARY_RELEASE} DIRECTORY)
-  set(ZeroMQ_LIBRARY_DIRECTORY "${ZeroMQ_LIBRARY_DIRECTORY}" CACHE ON FILEPATH)
+  set(ZeroMQ_LIBRARY_DIRECTORY "${ZeroMQ_LIBRARY_DIRECTORY}" CACHE PATH "Directory containing ZeroMQ libs")
       endif()
       if(EXISTS "${ZeroMQ_LIBRARY_DEBUG}")
         set_property(TARGET libzmq APPEND PROPERTY
