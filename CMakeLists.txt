@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.17)
 project(gravity-meta)
 
+set(CMAKE_POLICY_DEFAULT_CMP0144 NEW)
+
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}/cmake")
 include(GravityExternalUrls)
 include(GravitySupport)
